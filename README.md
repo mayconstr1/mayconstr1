@@ -34,6 +34,15 @@ Graduando em **Engenharia de Software** (Ampli), em transição consolidada de l
 
 ### Projetos em destaque
 
-- **Nexus** — Plataforma web e desktop de comunicação e voz em tempo real (WebRTC/LiveKit, Docker, Caddy HTTPS, segurança e LGPD).
+As imagens são as telas públicas de entrada. Sem conversa, cliente ou número de venda.
+
+<p>
+  <a href="https://galeradiscordo.duckdns.org"><img src="prints/nexus.png" alt="Entrada do NEXUS" width="32%"></a>
+  <a href="https://d-santz-precificacao.vercel.app"><img src="prints/dsantz.png" alt="Entrada da precificação D'Santz" width="32%"></a>
+  <a href="https://jogo-idle-beige.vercel.app"><img src="prints/guerreiros.png" alt="Entrada de Guerreiros da Aura" width="32%"></a>
+</p>
+
+- **NEXUS** — Plataforma web e desktop de comunicação e voz em tempo real (WebRTC/LiveKit, Docker, Caddy HTTPS, segurança e LGPD).
 - **D'Santz** — Sistema web de precificação e cardápio integrado à automação de atendimento no WhatsApp via APIs REST, webhooks e Supabase.
+- **Guerreiros da Aura** — Jogo idle no navegador e no celular, com conta e progresso salvo. Nome ainda provisório.
 - **Lab de Integrações ERP** — Projeto prático *API-first* (OpenAPI 3.1, Node.js e SQLite) com foco em idempotência, rastreabilidade e eventos.
